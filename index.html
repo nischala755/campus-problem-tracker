@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Problem Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Campus Problem Tracker</h1>
+    <p>Record a campus issue, the outcome you want, and one next action.</p>
+    <form id="report-form">
+      <label>Problem <input name="problem" required placeholder="What is happening?"></label>
+      <label>People affected <input name="people" placeholder="Who is affected?"></label>
+      <label>Desired outcome <input name="outcome" required placeholder="What would better look like?"></label>
+      <label>Assumption to test <input name="assumption" placeholder="What might help?"></label>
+      <label>Next action <input name="nextAction" placeholder="What will you try first?"></label>
+      <button>Add report</button>
+    </form>
+    <p id="message" role="status"></p>
+    <h2>Reports</h2>
+    <div id="reports"></div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
